@@ -1,0 +1,10 @@
+U <- c(3, -2, 5)
+V <- c(-4, -1, 6)
+
+cat("a =", sum(U * V), "\n")
+cat("b =", sum((U + 3) * (V - 4)), "\n")
+cat("c =", sum(V^2), "\n")
+cat("d =", sum(U) * (sum(V))^2, "\n")
+cat("e =", sum(U * V^2), "\n")
+cat("f =", sum(U^2 - 2 * V^2 + 2), "\n")
+cat("g =", sum(U / V), "\n")
